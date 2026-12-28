@@ -1,0 +1,10 @@
+The city, reports an hour: Sat 20 152.9, Sat 21 201.7, Sat 22 307.4, Sat 23 325.4 | busiest hour of the week: Sat 23
+Sat 20, the most: H-4_8 3.04, H-5_18 1.83, H-5_15 1.83, H-5_16 1.67
+Sat 21, the most: H-5_18 2.75, H-5_15 2.46, H-4_8 2.17, H-4_12 2.15
+Sat 22, the most: H-5_18 3.54, H-5_16 2.92, H-3_17 2.88, H-1_1 2.83
+Sat 23, the most: H-1_1 3.71, H-5_15 3.50, H2_0 3.44, H-5_18 3.29
+By Columbus Circle (H-4_8) at 8 pm: 136 of 158 reports about helicopters, 86.1%
+Saturdays with a helicopter report there at 8 pm: 20 of 52; at any hour: 44 of 52; the most in one evening: 23
+Saturdays with one noise report or none there at 8 pm: 33 of 52
+Without its three busiest Saturdays: 2.18 an hour there
+Lower East Side (H-1_1) at 11 pm: 157 of 193 about loud music or parties, 81.3%

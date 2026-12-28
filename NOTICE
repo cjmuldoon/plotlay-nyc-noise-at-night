@@ -1,0 +1,27 @@
+New York noise at night: where New Yorkers report noise to 311 on an average Saturday night of 2025.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE
+  python/ is licensed under the MIT licence (LICENSE).
+
+DATA WE MADE
+  The tables in data/ and the pictures in visuals/ are licensed under Creative Commons Attribution 4.0 International
+  (LICENSE-DATA). Please credit: "New York noise at night: Plotlay (getplotlay.com), from NYC Open Data".
+
+UPSTREAM SOURCES
+
+  NYC Open Data, opendata.cityofnewyork.us. The City asks those who republish its data to name the source and version and
+  to describe the changes (Admin Code 23-502 (d)), and gives no warranty as to its completeness, accuracy, content or
+  fitness for any purpose (Admin Code 23-504 (a)).
+    - 311 Service Requests from 2010 to Present, dataset erm2-nwe9, https://data.cityofnewyork.us/d/erm2-nwe9
+      Taken on 14 November 2026: every request of 2025 whose complaint type starts "Noise".
+      Changes: requests with no position left out; those closed as a duplicate of an earlier complaint left out; repeats from
+      the same address about the same complaint type in the same clock hour counted once; averaged by hour of the week;
+      counted into hexagons about 1 km across.
+    - BUILDING, NYC Office of Technology and Innovation, dataset 5zhs-2jue, https://data.cityofnewyork.us/d/5zhs-2jue
+      Taken in December 2026. Used in the pictures only. Changes: in Brooklyn and Queens, only buildings over 55 feet.
+
+  In the pictures: streets, water, parks and other buildings (c) OpenStreetMap contributors, available under the Open
+  Database Licence (ODbL), tiles Protomaps. Lit windows are generated.
+
+Nothing here implies endorsement by the City of New York or any of its agencies.
